@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : MediReminder
+ Fichier : strings.xml
+ Description : Textes de l'application
+ Responsable(s) :
+ - Fessar Najat
+-->
+<resources>
+    <string name="app_name">MediReminder</string>
+
+    <!-- Login / Inscription -->
+    <string name="titre_connexion">Connexion</string>
+    <string name="hint_identifiant">Identifiant</string>
+    <string name="hint_mdp">Mot de passe</string>
+    <string name="afficher_mdp">Afficher le mot de passe</string>
+    <string name="btn_connexion">Se connecter</string>
+    <string name="erreur_champs">Veuillez remplir tous les champs</string>
+    <string name="titre_inscription">Inscription</string>
+    <string name="hint_nom_complet">Nom complet</string>
+    <string name="hint_confirmation">Confirmer le mot de passe</string>
+    <string name="btn_inscrire">S\'inscrire</string>
+    <string name="pas_de_compte">Pas encore de compte ?</string>
+    <string name="erreur_identifiants">Identifiant ou mot de passe incorrect</string>
+    <string name="erreur_mdp_court">Le mot de passe doit contenir au moins 6 caractères</string>
+    <string name="erreur_mdp_diff">Les mots de passe ne correspondent pas</string>
+    <string name="erreur_existe">Cet identifiant existe déjà</string>
+    <string name="succes_inscription">Inscription réussie, connectez-vous</string>
+
+    <!-- Accueil -->
+    <string name="titre_accueil">Mes rappels</string>
+    <string name="bienvenue">Bonjour %1$s, voici vos médicaments du jour</string>
+    <string name="btn_ajouter">+ Ajouter un médicament</string>
+    <string name="menu_reinitialiser">Réinitialiser les prises</string>
+    <string name="menu_deconnexion">Déconnexion</string>
+    <string name="popup_details">Détails</string>
+    <string name="popup_modifier">Modifier</string>
+    <string name="popup_valider">Valider la prise</string>
+    <string name="popup_supprimer">Supprimer</string>
+    <string name="etat_pris">Pris</string>
+    <string name="etat_attente">En attente</string>
+    <string name="detail_format">Dosage : %1$s\nFréquence : %2$s\nHeure(s) : %3$s\nÉtat : %4$s</string>
+    <string name="btn_fermer">Fermer</string>
+    <string name="dialog_titre">Confirmation</string>
+    <string name="dialog_message">Voulez-vous vraiment supprimer ce médicament ?</string>
+    <string name="oui">Oui</string>
+    <string name="non">Non</string>
+    <string name="msg_ajoute">Médicament ajouté</string>
+    <string name="msg_modifie">Médicament modifié</string>
+    <string name="msg_supprime">Médicament supprimé</string>
+    <string name="msg_pris">Prise validée</string>
+    <string name="msg_reinit">Prises réinitialisées</string>
+
+    <!-- Ajout / Modification -->
+    <string name="titre_ajout">Ajouter un médicament</string>
+    <string name="titre_modifier">Modifier le médicament</string>
+    <string name="hint_nom">Nom du médicament</string>
+    <string name="hint_dosage">Dosage (ex : 500 mg)</string>
+    <string name="label_frequence">Fréquence</string>
+    <string name="label_heures">Heure(s) de prise</string>
+    <string name="btn_heure_n">Heure %1$d : %2$s</string>
+    <string name="choisir">choisir</string>
+    <string name="info_8h">Les 2 autres prises seront calculées automatiquement (+8 h et +16 h).</string>
+    <string name="btn_enregistrer">Enregistrer</string>
+    <string name="btn_annuler">Annuler</string>
+
+    <string-array name="frequences">
+        <item>1 fois par jour</item>
+        <item>2 fois par jour</item>
+        <item>3 fois par jour</item>
+        <item>Toutes les 8 heures</item>
+        <item>Un jour sur deux</item>
+        <item>1 fois par semaine</item>
+        <item>2 fois par semaine</item>
+        <item>3 fois par semaine</item>
+        <item>4 fois par semaine</item>
+        <item>1 fois par mois</item>
+    </string-array>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : MediReminder
+ Fichier : menu_accueil.xml
+ Description : Menu d'options de l'écran d'accueil
+ Responsable(s) :
+ - Nassiri Ghizlane
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_reinitialiser"
+        android:title="@string/menu_reinitialiser" />
+    <item
+        android:id="@+id/action_deconnexion"
+        android:title="@string/menu_deconnexion" />
+</menu>
